@@ -1,0 +1,26 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}
+body{background:#f5f7fa}
+a{text-decoration:none;color:inherit}
+.navbar{background:#020617;color:white;padding:16px;position:fixed;width:100%;top:0;z-index:10}
+.nav-container{max-width:1200px;margin:auto;display:flex;justify-content:space-between;align-items:center}
+.nav-container ul{list-style:none;display:flex;gap:20px}
+.btn,.nav-container .btn{background:#22c55e;padding:8px 16px;border-radius:6px;color:white}
+.hero{margin-top:70px;position:relative;height:90vh;background:url("assets/hero.jpg") center/cover no-repeat;display:flex;align-items:center}
+.overlay{position:absolute;inset:0;background:linear-gradient(90deg,#020617 0%,rgba(2,6,23,.75) 50%,transparent)}
+.hero-content{position:relative;color:white;padding-left:8%;max-width:600px}
+.hero-content h1{font-size:3.4rem}
+.hero-content p{margin:20px 0;color:#cbd5f5}
+.cta{background:#22c55e;padding:14px 28px;border-radius:10px;display:inline-block;font-weight:bold}
+.benefits{display:flex;gap:20px;justify-content:center;padding:80px}
+.benefit{background:white;padding:20px;border-radius:14px;width:260px;text-align:center}
+.benefit img{width:100%;border-radius:12px}
+.free{text-align:center;padding:80px;background:#020617;color:white}
+.free form{margin-top:20px}
+.free input{padding:12px;width:250px;border-radius:6px;border:none}
+.free button{padding:12px 20px;border:none;border-radius:6px;background:#22c55e;color:white;margin-left:8px}
+.testimonials{text-align:center;padding:80px}
+.testimonial-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:1000px;margin:auto}
+.testimonial{background:white;padding:20px;border-radius:14px}
+.testimonial img{width:100%;border-radius:12px}
+.cta-final{text-align:center;padding:100px;background:#020617;color:white}
+footer{text-align:center;padding:20px;background:#020617;color:#94a3b8}
